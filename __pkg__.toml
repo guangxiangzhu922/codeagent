@@ -1,0 +1,6 @@
+[package]
+name = "codeagent"
+version = "0.1.0"
+description = "Command-line code agent REPL on koala/openai (OpenAI-compatible endpoint)"
+dependencies = []
+natives = []
